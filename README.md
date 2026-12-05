@@ -1,4 +1,4 @@
-# The Theory of Fundamentally Deterministic Universe
+# Deterministic interpretations of quantum mechanics
 
 ## 1. Abstract
 
@@ -84,12 +84,16 @@ Figure 3. Correlation between singlet state spins as a function of angle differe
 
 The magical things happens when we actually perform such multiple experiments on multiple singlet states and plot a correlation chart. On the plot we see that the correlation is described by the following forumula: `sin²(θ/2)` (see Figure 3, quantum correlation). One can ask, what is magical about that? Its just another formula, not a linear, but trigonometric. The formula indicates that we experience a correlation that is not possible in the local and real classical point of view. We are not able to create such a classical setup when we get stronger correlation that the linear one that we have presented. For the quantum setup we can separate the particles from a single state hundreds kilometers away and still get the correlations described by `sin²(θ/2)`. Its worth to underline, that we do not observe any data exchange faster than light (actually it should be instant data exchange, based on the experiments results). But we do observe correlations that works without carrying about the distance. The famous statement about "spooky action at a distance" is a bit misleading. It should rather be "spooky correlation at a distance". We are not able to send any data faster than light in such a quantum setup.
 
-The results of quantum experiments requires that we reject the assumptions of, at least one of the following:
+The results of quantum experiments require us to reject at least one of the following assumptions:
 
-- locality
-- realism
+1. Determinism (each measurement result is fixed in advance by pre-existing properties, fundamental randomness does not exist)
+2. Locality (objects are only directly influenced by their immediate surroundings, "causal" interactions are local)
+3. Statistical independence (the measurement settings are independent of the hidden variables)
+4. Unique outcomes (each measurement has a single, definite outcome)
 
-Based on the Copenhagen interpretation there are no non-local interactions. What we do observe are non-local correlations, which tend to be stronger than non-local correlations in classical physics. The famous quantum entanglement is an inherently local phenomenon because for the entanglement itself to happen, both particles must be in a direct neighborhood. Since locality in such interpretation is safed, we must reject the realism. What does it mean? It means that without an interaction, any quantum objects or group of objects described by wave function are not a physical thing. They are just a "potential physical things" with a given probabilities to get real at the moment of interaction (its called wave function collapse). Moreover, the result of a collapse is fundamentally random. It cannot be deduce from any "hidden variables" or other missing data. Sticking with a localism we sacrifice causation.  “Do you really believe the moon is not there when you are not looking at it?” Einstein once asked to underline his doubts in the realess interpretation.
+Each assumption has been rejected by some interpretation: the Copenhagen interpretation gives up determinism (measurement results are created by measurement rather than fixed in advance), Bohmian mechanics gives up locality, superdeterminism gives up statistical independence, and the many-worlds interpretation gives up unique outcomes.
+
+Based on the Copenhagen interpretation there are no non-local interactions. What we do observe are non-local correlations, which tend to be stronger than non-local correlations in classical physics. The famous quantum entanglement is an inherently local phenomenon because for the entanglement itself to happen, both particles must be in a direct neighborhood. Since locality in such interpretation is safed, we must reject determinism (and, together with it, realism). What does it mean? It means that without an interaction, any quantum objects or group of objects described by wave function are not a physical thing. They are just a "potential physical things" with a given probabilities to get real at the moment of interaction (its called wave function collapse). Moreover, the result of a collapse is fundamentally random. It cannot be deduce from any "hidden variables" or other missing data. Sticking with a localism we sacrifice causation.  “Do you really believe the moon is not there when you are not looking at it?” Einstein once asked to underline his doubts in the realess interpretation.
 
 The concept of magically strong correlations can be presented in the more understandable form of a CHSH game [3]. The CHSH game illustrates how quantum mechanics can violate classical limits on correlations, leading to results that are impossible in any classical setup.
 
@@ -448,9 +452,13 @@ The probability that both particles are found with the same spin when measured a
 P(same spin) = sin²(θ/2)
 ```
 
-## 4. Beyond Randomness and Towards Determinism
+## 4. Summary
 
-Experiments force us to reject either locality or realism (or both ... that will be crazy!). Just to recal, the most accepted interpretation is based on fundamental randomness. Are there any interpretations saving realism and at the same time rejecting fundamental randomness? The promising candidate is de Broglie–Bohm theory. The theory does not introduce any novelty that can explain experiments better than the widely accepted QM equations do. Moreover, it complicates the calculations. But should we accept the limits coming from the quantum world and just agree with a fundamental randomness? This opens a philosophical debate on whether we should seek deterministic alternatives to the widely accepted probabilistic framework of quantum mechanics.
+Experiments force us to reject at least one of the following: locality, determinism, or statistical independence. Just to recal, the most accepted interpretation is based on fundamental randomness. Are there any interpretations saving determinism and at the same time rejecting fundamental randomness?
+
+### de Broglie–Bohm theory (or Bohmian mechanics)
+
+The promising candidate is de Broglie–Bohm theory. The theory does not introduce any novelty that can explain experiments better than the widely accepted QM equations do. Moreover, it complicates the calculations. But should we accept the limits coming from the quantum world and just agree with a fundamental randomness? This opens a philosophical debate on whether we should seek deterministic alternatives to the widely accepted probabilistic framework of quantum mechanics.
 
 Assuming the determinism, our physical world is kind of a simulation and could be a Mandelbrot set like simulation (Figure 4), but with more dimensions (at least 4, 3D space + time) and a different set of equations. "The Theory of Fundamentally Deterministic Universe" fits to the set of theories called Fractal cosmology[5]. Mandelbrot set is a fractal and has a relatively simple definition that exhibits great complexity, especially as it is magnified. It implies that all other theories are secondary and they cannot desribe patterns appearing on each scale of maginitude (for example, General relativity describe patterns at some scale pretty well, but does not explain Dark Matter fenomenum).
 
@@ -458,6 +466,8 @@ Due to the results of quantum experiments the set seems to be calculated up fron
 
 ![alt text](./img/mandelbrot.jpg)
 Figure 4. Mandelbrot set visualization.
+
+### Superdeterminism
 
 Since the reality is calculated up front, there is no place for a free-will. The reality is superdeterministic. The following words of John Bell bring the concept of superdeterminism a little closer:
 
@@ -470,12 +480,30 @@ one set of measurements rather than another, the difficulty disappears. There is
 light signal to tell particle A what measurement has been carried out on particle B, because the universe, 
 including particle A, already “knows” what that measurement, and its outcome, will be.”
 
-Based on such a superdeterministic interpretation, one can conclude that "the decision maker" in the present is somehow influenced by the decision outcome happening in the future. Superdeterminism includes the concept of total connectivness. To sum up the John Bell words let's recall another quote: 
+Based on such a superdeterministic interpretation, one can conclude that "the decision maker" in the present is somehow influenced by the decision outcome happening in the future. Superdeterminism includes the concept of total connectivness.
 
-> In nature, nothing exists alone.  
-~Rachel Carson
+In other words, superdeterminism escapes Bell's theorem not by giving up determinism or locality, 
+but by giving up statistical independence (also called measurement independence, free choice, or 
+the no-conspiracy assumption): the measurement settings are correlated with the hidden variables 
+of the measured system, because both are determined by a common cause in their shared past 
+(a correlation, not prescience). Outcomes stay predetermined and no non-local influence is needed, 
+so the model keeps both determinism and locality — at least in the thin sense of parameter and 
+outcome independence; Bell's local causality would still object. The price is an unimaginably 
+fine-tuned universe, in which whatever determines the settings and whatever determines the hidden 
+variables are correlated with exactly the precision needed to reproduce the quantum correlations. 
+Together with Bohmian mechanics (which gives up locality) and the Copenhagen interpretation (which 
+gives up determinism), it is one of the three ways out of Bell's theorem: the spookiness is not 
+deleted, it is relocated.
 
-While interpretations of quantum mechanics vary, experimental evidence continues to challenge our classical understanding of the world. Whether through randomness or determinism, the mysteries of quantum entanglement remain at the forefront of scientific inquiry.
+### Many-worlds interpretation
+
+There is one more way to save determinism, and arguably the most conservative one, because it adds nothing to the quantum formalism: it simply takes the Schrödinger equation always to hold. In the many-worlds interpretation[17] the wave function evolves only via the Schrödinger equation and never collapses. A measurement is an ordinary interaction in which the measuring device (and the observer) become entangled with the system, so the superposition does not disappear but spreads. Every outcome allowed by the Born rule is realized, each in its own branch of the wave function, and in every branch the observer sees a single, definite result.
+
+The interpretation is deterministic (the evolution of the wave function is fixed by the equations), local (there is no collapse and no influence connects the branches[18]) and it respects statistical independence (there are no hidden variables to be correlated with the settings). What it gives up is unique outcomes: the question "which outcome will I get?" has no single answer, because there will be one "me" per outcome. Probability does not vanish, though; it is reinterpreted as self-locating uncertainty. Before the measurement an observer does not know which future branch they will be in, and it can be argued that rational betting under such uncertainty reproduces the Born weights. This is the main open problem of the interpretation, known as the problem of probability.
+
+Fundamental randomness is rejected, determinism is saved and no non-local hidden mechanism is needed. 
+The price is an enormously branching universe in which every possible outcome occurs somewhere. 
+Together with Bohmian mechanics (which gives up locality), the Copenhagen interpretation (which gives up determinism) and superdeterminism (which gives up statistical independence), it is the fourth way out of Bell's theorem, and the only one that needs nothing beyond the Schrödinger equation. The Copenhagen interpretation, by contrast, has to add two postulates on top of the Schrödinger equation: the Born rule, which assigns probabilities to the outcomes, and the collapse of the wave function, a random and non-unitary jump that selects one outcome and is taken to occur at a boundary between the quantum system and the classical apparatus (the Heisenberg cut). The Schrödinger equation alone can do neither of these things, because it is linear and deterministic: it only ever turns a superposition into a bigger superposition. Whether the Born rule can be derived rather than postulated within the many-worlds interpretation is the open problem mentioned above.
 
 ## 5. Recommended materials for the research continuation
 
@@ -526,3 +554,7 @@ Other related materials:
 15. "Is This What Quantum Mechanics Looks Like?", Veritasium, https://www.youtube.com/watch?v=WIyTZDHuarQ
 
 16. "David Bohm's Pilot Wave Interpretation of Quantum Mechanics", Sabine Hossenfelder, https://www.youtube.com/watch?v=ix9nJmz4mGg
+
+17. "'Relative State' Formulation of Quantum Mechanics", Hugh Everett, https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.29.454
+
+18. "Information flow in entangled quantum systems", David Deutsch and Patrick Hayden, https://royalsocietypublishing.org/doi/10.1098/rspa.2000.0585
